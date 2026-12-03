@@ -4,7 +4,7 @@ QBasic Gorillas (Microsoft, 1990), restored for the browser. Two gorillas on a c
 
 Play it: https://busflicks.com/gorillas/
 
-%%VIDEO%%
+https://github.com/user-attachments/assets/f24b371c-23c8-4e91-b6fc-85d40b44384d
 
 Trailer: [media/gorillas-trailer.mp4](media/gorillas-trailer.mp4)
 
