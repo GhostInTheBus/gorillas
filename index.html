@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="theme-color" content="#0000AA">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>QBasic Gorillas | busflicks</title>
+<meta name="description" content="QBasic Gorillas (Microsoft, 1990) rebuilt for the browser. Two gorillas, one skyline, one exploding banana.">
+<style>
+  @font-face { font-family: "Press Start 2P"; font-display: swap; src: url(data:font/woff2;base64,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) format("woff2"); }
+  @font-face { font-family: "VT323"; font-display: swap; src: url(data:font/woff2;base64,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) format("woff2"); }
+  :root { color-scheme: dark; --sky: #0000AA; --yellow: #FFFF55; --lcyan: #55FFFF; --lred: #FF5555; --gray: #AAAAAA;
+    --px: "Press Start 2P", ui-monospace, Menlo, monospace; --vt: "VT323", ui-monospace, Menlo, Consolas, monospace; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; background: var(--sky); color: #fff; font-family: var(--vt); }
+  body { display: flex; flex-direction: column; align-items: center; min-height: 100dvh; }
+  header { width: min(100%, 1200px); display: flex; justify-content: space-between; align-items: center; gap: 12px;
+    padding: 18px 32px; font-family: var(--px); font-size: 12px; }
+  header a { color: var(--lcyan); text-decoration: none; }
+  header a:hover { color: #fff; }
+  header .t { color: #fff; font-size: 10px; text-align: center; }
+  #mute { font-family: var(--px); font-size: 10px; color: var(--yellow); background: none; border: 2px solid var(--yellow);
+    border-radius: 0; padding: 8px 10px; text-transform: uppercase; cursor: pointer; white-space: nowrap; }
+  #mute:hover { background: var(--yellow); color: #000; }
+  #stage { width: min(calc(100% - 24px), calc((100dvh - 250px) * 4 / 3), 960px); aspect-ratio: 4 / 3; background: #000;
+    border: 4px solid #000; box-shadow: 6px 6px 0 #000; overflow: hidden; position: relative; cursor: text; margin: 0 0 22px; }
+  canvas { width: 100%; height: 100%; display: block; image-rendering: pixelated; image-rendering: crisp-edges; }
+  #kb { position: fixed; left: 0; bottom: 0; width: 1px; height: 1px; opacity: 0; font-size: 16px; border: 0; padding: 0; }
+  footer { width: 100%; margin-top: auto; background: #000; color: var(--gray); font-size: 21px; line-height: 1.2;
+    padding: 20px 32px 24px; display: flex; flex-direction: column; align-items: center; }
+  footer > div { width: min(100%, 1136px); }
+  footer b { color: var(--yellow); font-weight: normal; }
+  footer .credit { color: #808080; font-size: 17px; margin-top: 8px; }
+
+  /* title screen: while a menu panel is up, it takes over the page and the game canvas hides */
+  #stage:has(> #ui:not([hidden])) { width: 100%; aspect-ratio: auto; flex: 1 0 auto; display: flex; flex-direction: column;
+    background: transparent; border: 0; box-shadow: none; overflow: visible; cursor: default; margin: 0; }
+  #stage:has(> #ui:not([hidden])) > canvas { display: none; }
+  body:has(#ui:not([hidden])) header .t { visibility: hidden; }
+  #ui { flex: 1 0 auto; display: flex; flex-direction: column; align-items: center; width: 100%; }
+  #ui[hidden], .panel[hidden], #p-over[hidden] { display: none; }
+
+  .panel { width: min(calc(100% - 40px), 640px); padding: 0 0 36px; color: #fff; font-size: 22px; line-height: 1.2; text-align: center;
+    display: flex; flex-direction: column; align-items: center; gap: 18px; }
+  .panel h1 { margin: 0; font-family: var(--px); font-weight: normal; color: var(--yellow); line-height: 1; letter-spacing: .04em;
+    font-size: clamp(22px, 4.6vw, 44px); text-shadow: .1em .1em 0 var(--lred); }
+  #p-menu h1 { font-size: clamp(34px, 7.4vw, 88px); text-shadow: .09em .09em 0 var(--lred); }
+  .panel h2 { margin: 6px 0 2px; font-family: var(--px); font-weight: normal; font-size: 12px; line-height: 1.4; color: var(--yellow); letter-spacing: .04em; text-transform: uppercase; }
+  .panel p { margin: 0; text-wrap: balance; }
+  .panel .tag { font-size: clamp(24px, 3.2vw, 36px); line-height: 1.15; }
+  .panel .sub { font-size: clamp(19px, 2vw, 24px); color: var(--lcyan); }
+  .panel b { color: var(--yellow); font-weight: normal; }
+  .sun { width: 104px; height: 104px; display: block; animation: sun 1.6s ease-in-out infinite alternate; }
+  @keyframes sun { from { transform: rotate(-5deg); } to { transform: rotate(5deg) translateY(-6px); } }
+  .hint { font-family: var(--px); font-size: 12px !important; line-height: 1.5; animation: blink 1.2s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: .15; } }
+  @media (hover: none) { .hint { display: none; } }
+
+  .menu { width: min(100%, 560px); display: flex; flex-direction: column; gap: 18px; margin-top: 6px; }
+  .panel button { font-family: var(--px); font-size: 11px; line-height: 1.3; color: #fff; background: transparent; border: 2px solid #fff;
+    border-radius: 0; padding: 8px 12px; cursor: pointer; text-transform: uppercase; }
+  .panel button:hover { background: #fff; color: #000; }
+  .panel button:disabled { opacity: .5; cursor: default; }
+  .panel button.sm { font-size: 9px; padding: 4px 8px; }
+  .panel button.big { --bc: var(--yellow); display: flex; align-items: center; gap: 16px; width: 100%; margin: 0; padding: 16px 20px;
+    text-align: left; text-transform: none; background: var(--bc); color: #000; border: 4px solid #000; box-shadow: 6px 6px 0 #000;
+    transition: transform .08s, box-shadow .08s; }
+  .panel button.big:hover { background: var(--bc); color: #000; transform: translate(-2px, -2px); box-shadow: 8px 8px 0 #000; }
+  .panel button.big:active { transform: translate(4px, 4px); box-shadow: 2px 2px 0 #000; }
+  .panel button:focus-visible { outline: 3px dashed #fff; outline-offset: 4px; }
+  .big .lbl { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .big .l1 { font-family: var(--px); font-size: 16px; line-height: 1.3; }
+  .big .l2 { font-family: var(--vt); font-size: 22px; line-height: 1; color: #222; }
+  .big kbd { font-family: var(--px); font-size: 14px; background: #000; color: var(--bc); padding: 8px 10px; }
+
+  #p-lobby { width: min(calc(100% - 40px), 900px); text-align: left; align-items: stretch; gap: 10px; padding-top: 4px; }
+  #p-lobby .menu { width: 100%; margin: 4px 0 8px; }
+  .box { background: #000; border: 3px solid #000; box-shadow: 4px 4px 0 #000; padding: 10px 12px; margin: 0 0 12px; display: flex;
+    gap: 10px; align-items: center; justify-content: center; flex-wrap: wrap; font-size: 20px; }
+  .panel input, .panel select { background: var(--sky); color: #fff; border: 2px solid var(--lcyan); border-radius: 0; font-family: var(--vt);
+    font-size: 20px; padding: 2px 6px; }
+  .panel input[type=text] { text-transform: uppercase; width: 5.5em; letter-spacing: .2em; }
+  .panel input[type=checkbox] { accent-color: var(--yellow); }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; margin: 8px 0; }
+  .cols .box { justify-content: flex-start; }
+  @media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+  .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 22px; }
+  #rooms { list-style: none; margin: 0; padding: 0; max-height: 240px; overflow: auto; }
+  #rooms li { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 6px 0; border-bottom: 2px dashed rgba(255,255,255,.25); font-size: 20px; }
+  #rooms li span { color: var(--lcyan); font-size: 18px; }
+  .code { font-family: var(--px); font-size: clamp(30px, 8vw, 54px); letter-spacing: .2em; color: var(--yellow); text-shadow: .1em .1em 0 var(--lred); margin: 8px 0; }
+  .link { word-break: break-all; color: var(--lcyan); font-size: 20px; }
+  #p-over { position: absolute; left: 0; right: 0; bottom: 8px; display: flex; gap: 10px; justify-content: center; align-items: center; z-index: 5; flex-wrap: wrap; }
+  #p-over button { font-family: var(--px); font-size: 10px; color: #000; background: var(--yellow); border: 3px solid #000; border-radius: 0; box-shadow: 3px 3px 0 #000; padding: 6px 12px; cursor: pointer; }
+  #p-over button:disabled { opacity: .6; }
+  #p-over span { color: #fff; font-size: 20px; background: #000; padding: 2px 8px; }
+  #toast { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); background: #AA0000; color: #fff; border: 3px solid #000;
+    box-shadow: 4px 4px 0 #000; padding: 4px 12px; font-size: 20px; z-index: 6; max-width: calc(100% - 24px); }
+  #toast[hidden] { display: none; }
+
+  #skyline { position: relative; width: 100%; height: clamp(110px, 26vw, 320px); margin-top: auto; overflow: hidden; }
+  #skyline svg { display: block; width: 100%; height: 100%; }
+
+  @media (max-width: 640px) {
+    header { padding: 14px 16px; font-size: 9px; }
+    header .t, #mute { font-size: 8px; }
+    .panel { width: calc(100% - 32px); gap: 16px; padding-bottom: 28px; }
+    .sun { width: 80px; height: 80px; }
+    .menu { gap: 14px; }
+    .panel button.big { padding: 14px; gap: 12px; }
+    .big .l1 { font-size: 12px; }
+    .big .l2 { font-size: 18px; }
+    .big kbd { font-size: 12px; }
+    #skyline .taunt, #skyline .score { display: none; }
+    footer { padding: 20px 20px 24px; font-size: 19px; }
+    footer .credit { font-size: 16px; }
+  }
+  @media (prefers-reduced-motion: reduce) { .sun, .hint { animation: none; } .panel button.big { transition: none; } }
+</style>
+</head>
+<body>
+<header>
+  <a href="/">&lt; BUSFLICKS.COM</a>
+  <span class="t">GORILLAS <span id="status"></span></span>
+  <button id="mute" type="button" aria-label="Toggle sound">sound: on</button>
+</header>
+<div id="stage"><canvas id="c" width="640" height="350" aria-label="QBasic Gorillas game screen"></canvas>
+  <div id="ui" hidden>
+    <div class="panel" id="p-menu">
+      <svg class="sun" viewBox="0 0 112 112" aria-hidden="true"><g stroke="#FFFF55" stroke-width="4"><line x1="92.0" y1="56.0" x2="110.0" y2="56.0"/><line x1="89.3" y1="69.8" x2="98.5" y2="73.6"/><line x1="81.5" y1="81.5" x2="94.2" y2="94.2"/><line x1="69.8" y1="89.3" x2="73.6" y2="98.5"/><line x1="56.0" y1="92.0" x2="56.0" y2="110.0"/><line x1="42.2" y1="89.3" x2="38.4" y2="98.5"/><line x1="30.5" y1="81.5" x2="17.8" y2="94.2"/><line x1="22.7" y1="69.8" x2="13.5" y2="73.6"/><line x1="20.0" y1="56.0" x2="2.0" y2="56.0"/><line x1="22.7" y1="42.2" x2="13.5" y2="38.4"/><line x1="30.5" y1="30.5" x2="17.8" y2="17.8"/><line x1="42.2" y1="22.7" x2="38.4" y2="13.5"/><line x1="56.0" y1="20.0" x2="56.0" y2="2.0"/><line x1="69.8" y1="22.7" x2="73.6" y2="13.5"/><line x1="81.5" y1="30.5" x2="94.2" y2="17.8"/><line x1="89.3" y1="42.2" x2="98.5" y2="38.4"/></g><circle cx="56" cy="56" r="31" fill="#FFFF55"/><rect x="43" y="46" width="7" height="7" fill="#0000AA"/><rect x="62" y="46" width="7" height="7" fill="#0000AA"/><path d="M42 63 Q56 77 70 63" stroke="#0000AA" stroke-width="4" fill="none"/></svg>
+      <h1>GORILLAS</h1>
+      <p class="tag">Two apes. One skyline. Endless exploding bananas.</p>
+      <p class="sub">QBasic Gorillas (1990), rebuilt for the browser. Now with online play.</p>
+      <div class="menu">
+        <button class="big" id="b-online" type="button" style="--bc:#FFFF55"><span class="lbl"><span class="l1">PLAY ONLINE</span><span class="l2">Challenge anyone, anywhere</span></span><kbd>1</kbd></button>
+        <button class="big" id="b-cpu" type="button" style="--bc:#55FFFF"><span class="lbl"><span class="l1">VS COMPUTER</span><span class="l2">Easy, Medium, Hard, Impossible</span></span><kbd>2</kbd></button>
+        <button class="big" id="b-local" type="button" style="--bc:#FFFFFF"><span class="lbl"><span class="l1">2 PLAYERS, 1 SCREEN</span><span class="l2">Pass the keyboard, talk trash</span></span><kbd>3</kbd></button>
+      </div>
+      <p class="hint">PRESS 1, 2 OR 3</p>
+    </div>
+    <div class="panel" id="p-cpu" hidden>
+      <h1>VS COMPUTER</h1>
+      <p class="sub">First to 3 round wins. You are the left gorilla. Pick a level.</p>
+      <div class="menu">
+        <button class="big" data-lvl="easy" type="button" style="--bc:#FFFFFF"><span class="lbl"><span class="l1">EASY</span><span class="l2">Wild throws</span></span><kbd>1</kbd></button>
+        <button class="big" data-lvl="medium" type="button" style="--bc:#55FFFF"><span class="lbl"><span class="l1">MEDIUM</span><span class="l2">Close but sloppy</span></span><kbd>2</kbd></button>
+        <button class="big" data-lvl="hard" type="button" style="--bc:#FFFF55"><span class="lbl"><span class="l1">HARD</span><span class="l2">Reads the wind, rarely misses twice</span></span><kbd>3</kbd></button>
+        <button class="big" data-lvl="impossible" type="button" style="--bc:#FF5555"><span class="lbl"><span class="l1">IMPOSSIBLE</span><span class="l2">First shot, every time</span></span><kbd>4</kbd></button>
+      </div>
+      <button id="c-back" type="button">Back</button>
+      <p class="hint">PRESS 1 TO 4. ESC GOES BACK</p>
+    </div>
+    <div class="panel" id="p-lobby" hidden>
+      <div class="top"><span>You are <b id="l-name">...</b> <button class="sm" id="l-reroll" type="button">new name</button></span><span id="l-online"></span></div>
+      <div class="cols">
+        <div>
+          <h2>Quick match</h2>
+          <div class="menu"><button class="big" id="b-quick" type="button" style="--bc:#FFFF55"><span class="lbl"><span class="l1">FIND AN OPPONENT NOW</span></span></button></div>
+          <h2>Make a room</h2>
+          <div class="box">
+            <label>Rounds <select id="m-rounds"><option>1</option><option selected>3</option><option>5</option><option>7</option><option>10</option></select></label>
+            <label>Gravity <select id="m-grav"><option value="9.8" selected>Earth 9.8</option><option value="3.7">Mars 3.7</option><option value="1.6">Moon 1.6</option><option value="24.8">Jupiter 24.8</option></select></label>
+            <label><input type="checkbox" id="m-public" checked> list in lobby</label>
+            <button id="b-create" type="button">Create</button>
+          </div>
+          <h2>Join with a code</h2>
+          <div class="box"><input type="text" id="j-code" maxlength="4" placeholder="CODE" autocomplete="off" spellcheck="false"><button id="b-join" type="button">Join</button></div>
+        </div>
+        <div>
+          <h2>Open rooms</h2>
+          <ul id="rooms"></ul>
+        </div>
+      </div>
+      <div><button id="l-back" type="button">Back</button></div>
+    </div>
+    <div class="panel" id="p-wait" hidden>
+      <h2>Waiting for an opponent</h2>
+      <div class="code" id="w-code">----</div>
+      <p class="sub">Send this link to a friend, or wait for someone to join from the lobby.</p>
+      <p class="link" id="w-link"></p>
+      <div class="box"><button id="w-copy" type="button">Copy link</button><button id="w-leave" type="button">Cancel</button></div>
+    </div>
+    <div id="skyline" aria-hidden="true"></div>
+  </div>
+  <div id="p-over" hidden><span id="o-msg"></span><button id="o-rematch" type="button">Rematch</button><button id="o-leave" type="button">Leave</button></div>
+  <div id="toast" hidden></div>
+</div>
+<input id="kb" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-hidden="true" tabindex="-1">
+<footer>
+  <div><b>HOW TO PLAY:</b> type an angle, press Enter, type a velocity, press Enter. Mind the wind arrow at the bottom. Player 2 throws left, angle still measured up from the ground. On a phone, tap the screen to bring up the keyboard.</div>
+  <div class="credit">QBasic Gorillas &copy; Microsoft Corporation 1990. Rebuilt for the browser from the original GORILLA.BAS: same city generator, wind, gravity, pixel hit tests and banana bitmaps. Not affiliated with Microsoft.</div>
+</footer>
+
+<script>
+(() => {
+'use strict';
+
+/* ================= constants & palette ================= */
+const W = 640, H = 350, CW = 8, CH = 14, PI = Math.PI;
+const ASP = 350 * 4 / (3 * 640);              // default CIRCLE aspect in SCREEN 9
+const EGA = ['000000','0000AA','00AA00','00AAAA','AA0000','AA00AA','AA5500','AAAAAA',
+             '555555','5555FF','55FF55','55FFFF','FF5555','FF55FF','FFFF55','FFFFFF']
+  .map(h => [parseInt(h.slice(0,2),16), parseInt(h.slice(2,4),16), parseInt(h.slice(4),16)]);
+const rgb6 = v => [((v>>2&1)*2+(v>>5&1))*85, ((v>>1&1)*2+(v>>4&1))*85, ((v&1)*2+(v>>3&1))*85];
+
+const SPEED = 1;                    // >1 slows the game, <1 speeds it up
+const OBJECTCOLOR = 1, WINDOWCOLOR = 14, SUNATTR = 3, BACKATTR = 0, EXPLOSION = 2;
+const SUNHT = 39, GHEIGHT = 25;
+
+let pal = EGA.map(c => c.slice());
+const main = new Uint8Array(W * H);
+let pix = main;
+
+const bround = n => { const f = Math.floor(n), d = n - f; return d < .5 ? f : d > .5 ? f + 1 : (f % 2 === 0 ? f : f + 1); };
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+const rest = t => sleep(t * 1000 * SPEED);
+let rng = Math.random;
+const mulberry32 = a => () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; };
+const fnRan = x => Math.floor(rng() * x) + 1;
+
+/* ================= pixel primitives ================= */
+const set = (x, y, c) => { if (x >= 0 && x < W && y >= 0 && y < H) pix[y * W + x] = c; };
+const get = (x, y) => (x >= 0 && x < W && y >= 0 && y < H) ? pix[y * W + x] : -1;
+
+function line(x1, y1, x2, y2, c) {
+  x1 = bround(x1); y1 = bround(y1); x2 = bround(x2); y2 = bround(y2);
+  const dx = Math.abs(x2 - x1), dy = -Math.abs(y2 - y1), sx = x1 < x2 ? 1 : -1, sy = y1 < y2 ? 1 : -1;
+  let err = dx + dy;
+  for (;;) {
+    set(x1, y1, c);
+    if (x1 === x2 && y1 === y2) break;
+    const e2 = 2 * err;
+    if (e2 >= dy) { err += dy; x1 += sx; }
+    if (e2 <= dx) { err += dx; y1 += sy; }
+  }
+}
+function rectBF(x1, y1, x2, y2, c) {
+  x1 = bround(x1); y1 = bround(y1); x2 = bround(x2); y2 = bround(y2);
+  if (x1 > x2) [x1, x2] = [x2, x1];
+  if (y1 > y2) [y1, y2] = [y2, y1];
+  for (let y = y1; y <= y2; y++) for (let x = x1; x <= x2; x++) set(x, y, c);
+}
+function rectB(x1, y1, x2, y2, c) {
+  line(x1, y1, x2, y1, c); line(x2, y1, x2, y2, c); line(x2, y2, x1, y2, c); line(x1, y2, x1, y1, c);
+}
+function circle(cx, cy, r, c, a0 = 0, a1 = 2 * PI, asp = ASP) {
+  asp = Math.abs(asp);
+  let rx, ry;
+  if (asp < 1) { rx = r; ry = r * asp; } else { rx = r / asp; ry = r; }
+  if (a0 > a1) a1 += 2 * PI;
+  const n = Math.max(8, Math.ceil((a1 - a0) * Math.max(rx, ry) * 3));
+  let px = 0, py = 0;
+  for (let i = 0; i <= n; i++) {
+    const a = a0 + (a1 - a0) * i / n;
+    const x = bround(cx + rx * Math.cos(a)), y = bround(cy - ry * Math.sin(a));
+    if (i === 0) set(x, y, c); else line(px, py, x, y, c);
+    px = x; py = y;
+  }
+}
+function paint(x, y, c, border) {
+  x = bround(x); y = bround(y);
+  if (get(x, y) === border || get(x, y) < 0) return;
+  const seen = new Uint8Array(W * H), st = [x, y];
+  while (st.length) {
+    const yy = st.pop(), xx = st.pop();
+    if (xx < 0 || xx >= W || yy < 0 || yy >= H) continue;
+    const i = yy * W + xx;
+    if (seen[i] || pix[i] === border) continue;
+    seen[i] = 1; pix[i] = c;
+    st.push(xx + 1, yy, xx - 1, yy, xx, yy + 1, xx, yy - 1);
+  }
+}
+const cls = () => pix.fill(0);
+
+/* GET / PUT */
+function getSprite(x1, y1, x2, y2) {
+  const w = x2 - x1 + 1, h = y2 - y1 + 1, d = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) d[y * w + x] = Math.max(0, get(x1 + x, y1 + y));
+  return { w, h, d };
+}
+function put(sp, x, y, xor) {
+  x = bround(x); y = bround(y);
+  for (let j = 0; j < sp.h; j++) for (let i = 0; i < sp.w; i++) {
+    const X = x + i, Y = y + j;
+    if (X < 0 || X >= W || Y < 0 || Y >= H) continue;
+    const v = sp.d[j * sp.w + i];
+    pix[Y * W + X] = xor ? (pix[Y * W + X] ^ v) : v;
+  }
+}
+/* decode a planar EGA GET array (the DATA statements in GORILLA.BAS) */
+function decodeGet(longs) {
+  const b = [];
+  for (const L of longs) { const u = L >>> 0; b.push(u & 255, (u >>> 8) & 255, (u >>> 16) & 255, (u >>> 24) & 255); }
+  const w = b[0] | (b[1] << 8), h = b[2] | (b[3] << 8), rb = Math.ceil(w / 8), d = new Uint8Array(w * h);
+  for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) {
+    let c = 0;
+    for (let p = 0; p < 4; p++) {
+      const byte = b[4 + y * 4 * rb + p * rb + (x >> 3)];
+      if (byte & (0x80 >> (x & 7))) c |= 1 << p;
+    }
+    d[y * w + x] = c;
+  }
+  return { w, h, d };
+}
+const LBan = decodeGet([458758,202116096,471604224,943208448,943208448,943208448,471604224,202116096,0]);
+const DBan = decodeGet([262153,-2134835200,-2134802239,-2130771968,-2130738945,8323072,8323199,4063232,4063294]);
+const UBan = decodeGet([262153,4063232,4063294,8323072,8323199,-2130771968,-2130738945,-2134835200,-2134802239]);
+const RBan = decodeGet([458758,-1061109760,-522133504,1886416896,1886416896,1886416896,-522133504,-1061109760,0]);
+const drawBan = (x, y, r, draw) => put([LBan, UBan, DBan, RBan][r], x, y, !draw);
+
+/* ================= text layer (80 x 25, 8 x 14 cells) ================= */
+const gcv = document.createElement('canvas'); gcv.width = CW; gcv.height = CH;
+const gctx = gcv.getContext('2d', { willReadFrequently: true });
+const glyphs = new Map();
+function glyph(ch) {
+  let g = glyphs.get(ch);
+  if (g) return g;
+  gctx.clearRect(0, 0, CW, CH);
+  gctx.font = '13px Menlo, Consolas, "DejaVu Sans Mono", "Courier New", monospace';
+  gctx.fillStyle = '#fff'; gctx.textBaseline = 'alphabetic';
+  gctx.fillText(ch, 0, 11);
+  const d = gctx.getImageData(0, 0, CW, CH).data;
+  g = new Uint8Array(CW * CH);
+  for (let i = 0; i < CW * CH; i++) g[i] = d[i * 4 + 3] > 100 ? 1 : 0;
+  glyphs.set(ch, g);
+  return g;
+}
+function print(row, col, str, fg = 15, bg = 0) {
+  for (let k = 0; k < str.length; k++) {
+    const c = col + k;
+    if (c < 1 || c > 80 || row < 1 || row > 25) continue;
+    const g = glyph(str[k]), ox = (c - 1) * CW, oy = (row - 1) * CH;
+    for (let y = 0; y < CH; y++) for (let x = 0; x < CW; x++) set(ox + x, oy + y, g[y * CW + x] ? fg : bg);
+  }
+}
+const center = (row, text, fg = 15) => print(row, bround(40 - (text.length / 2 + .5)), text, fg);
+
+/* ================= palettes / screen modes ================= */
+function setText() { pal = EGA.map(c => c.slice()); pix = main; cls(); }
+function setGame() {
+  pal = EGA.map(c => c.slice());
+  pal[0] = rgb6(1); pal[1] = rgb6(46); pal[2] = rgb6(44); pal[3] = rgb6(54);
+  pal[5] = rgb6(7); pal[6] = rgb6(4); pal[7] = rgb6(3); pal[9] = rgb6(63);
+  pix = main; cls();
+}
+
+/* ================= canvas render loop ================= */
+const cv = document.getElementById('c'), ctx = cv.getContext('2d');
+const img = ctx.createImageData(W, H), d32 = new Uint32Array(img.data.buffer);
+(function render() {
+  const lut = pal.map(c => (255 << 24) | (c[2] << 16) | (c[1] << 8) | c[0]);
+  for (let i = 0; i < W * H; i++) d32[i] = lut[main[i] & 15];
+  ctx.putImageData(img, 0, 0);
+  requestAnimationFrame(render);
+})();
+
+/* ================= keyboard ================= */
+const kq = []; let kwait = null, touchMode = false;
+function pushKey(k) {
+  initAudio();
+  if (kwait) { const r = kwait; kwait = null; r(k); } else kq.push(k);
+}
+const ABORT = '\u0000abort';
+const nextKey = () => kq.length ? Promise.resolve(kq.shift()) : new Promise(r => { kwait = r; });
+const flushKeys = () => { kq.length = 0; };
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const tg = e.target; if (tg && tg !== document.getElementById('kb') && /^(INPUT|SELECT|TEXTAREA|BUTTON)$/.test(tg.tagName)) return;
+  if (e.key === 'Enter' || e.key === 'Backspace') { e.preventDefault(); pushKey(e.key); return; }
+  if (touchMode) return;
+  if (e.key.length === 1) { e.preventDefault(); pushKey(e.key); }
+});
+const kb = document.getElementById('kb');
+kb.addEventListener('input', e => {
+  if (e.inputType === 'deleteContentBackward') pushKey('Backspace');
+  else if (e.data) for (const ch of e.data) pushKey(ch);
+  kb.value = '';
+});
+document.getElementById('stage').addEventListener('pointerdown', e => {
+  if (e.target.closest('#ui, #p-over')) return;
+  if (e.pointerType === 'touch' || e.pointerType === 'pen') { touchMode = true; kb.focus(); }
+  initAudio();
+});
+
+/* ================= sound (PLAY / BEEP) ================= */
+let ac = null, muted = false, audioEnd = 0, pState = { tempo: 120, oct: 4, len: 4, style: .875, fg: true };
+function initAudio() {
+  if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) {} }
+  if (ac && ac.state === 'suspended') ac.resume();
+}
+document.getElementById('mute').addEventListener('click', e => {
+  muted = !muted; e.target.textContent = 'sound: ' + (muted ? 'off' : 'on'); initAudio();
+});
+function tone(freq, t0, dur, vol = .05) {
+  if (!ac || muted || dur <= 0) return;
+  const o = ac.createOscillator(), g = ac.createGain();
+  o.type = 'square'; o.frequency.value = freq;
+  g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(vol, t0 + .004);
+  g.gain.setValueAtTime(vol, Math.max(t0 + .004, t0 + dur - .006)); g.gain.linearRampToValueAtTime(0, t0 + dur);
+  o.connect(g); g.connect(ac.destination); o.start(t0); o.stop(t0 + dur + .01);
+}
+const SEMI = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 };
+function play(str) {
+  const s = str.toUpperCase().replace(/\s+/g, '');
+  const st = pState; let i = 0;
+  const num = () => { let m = /^\d+/.exec(s.slice(i)); if (!m) return null; i += m[0].length; return +m[0]; };
+  const dots = () => { let d = 0; while (s[i] === '.') { d++; i++; } return d; };
+  const dur = (len, d) => { let v = (60 / st.tempo) * 4 / len; let add = v / 2; for (let k = 0; k < d; k++) { v += add; add /= 2; } return v; };
+  const freq = (o, semi) => 32.703 * Math.pow(2, o + semi / 12);
+  const now = ac ? ac.currentTime : 0;
+  let t = Math.max(audioEnd, now + .02);
+  while (i < s.length) {
+    const ch = s[i++];
+    if (ch === 'M') { const m = s[i++]; if (m === 'B') st.fg = false; else if (m === 'F') st.fg = true; else if (m === 'N') st.style = .875; else if (m === 'L') st.style = 1; else if (m === 'S') st.style = .75; }
+    else if (ch === 'T') { const n = num(); if (n) st.tempo = Math.min(255, Math.max(32, n)); }
+    else if (ch === 'O') { const n = num(); if (n !== null) st.oct = Math.min(6, Math.max(0, n)); }
+    else if (ch === 'L') { const n = num(); if (n) st.len = n; }
+    else if (ch === '<') st.oct = Math.max(0, st.oct - 1);
+    else if (ch === '>') st.oct = Math.min(6, st.oct + 1);
+    else if (ch === 'P') { const n = num() || st.len; const d = dots(); t += dur(n, d); }
+    else if (ch === 'N') { const n = num() || 0; const d = dots(); const dd = dur(st.len, d);
+      if (n > 0) { const o = Math.floor((n - 1) / 12), sm = (n - 1) % 12; tone(freq(o, sm), t, dd * st.style); }
+      t += dd; }
+    else if (SEMI[ch] !== undefined) {
+      let semi = SEMI[ch];
+      if (s[i] === '#' || s[i] === '+') { semi++; i++; } else if (s[i] === '-') { semi--; i++; }
+      const n = num() || st.len; const d = dots(); const dd = dur(n, d);
+      tone(freq(st.oct, semi), t, dd * st.style); t += dd;
+    }
+  }
+  audioEnd = t;
+  if (st.fg && ac && !muted) return sleep(Math.max(0, (t - ac.currentTime) * 1000));
+  return Promise.resolve();
+}
+function beep() { if (ac && !muted) tone(800, ac.currentTime + .01, .2, .05); }
+
+/* ================= game state ================= */
+const GX = [0, 0, 0], GY = [0, 0, 0];
+let gravity = 9.8, wind = 0, sunHit = false, lastBuilding = 0;
+let GorD, GorL, GorR;
+
+/* ---- DrawGorilla: render onto a scratch buffer, GET the picture ---- */
+function drawGorilla(x, y, arms) {
+  const scratch = new Uint8Array(W * H), saved = pix; pix = scratch;
+  const O = OBJECTCOLOR;
+  rectBF(x - 4, y, x + 3, y + 6, O); rectBF(x - 5, y + 2, x + 4, y + 4, O);        // head
+  line(x - 3, y + 2, x + 2, y + 2, 0);                                              // brow
+  for (let i = -2; i <= -1; i++) { set(x + i, y + 4, 0); set(x + i + 3, y + 4, 0); } // nose
+  line(x - 3, y + 7, x + 2, y + 7, O);                                              // neck
+  rectBF(x - 8, y + 8, x + 7, y + 14, O); rectBF(x - 6, y + 15, x + 5, y + 20, O);  // body
+  for (let i = 0; i <= 4; i++) {                                                    // legs
+    circle(x + i, y + 25, 10, O, 3 * PI / 4, 9 * PI / 8);
+    circle(x - 6 + i, y + 25, 10, O, 15 * PI / 8, PI / 4);
+  }
+  circle(x - 5, y + 10, 5, 0, 3 * PI / 2, 0);                                       // chest
+  circle(x + 5, y + 10, 5, 0, PI, 3 * PI / 2);
+  for (let i = -5; i <= -1; i++) {
+    if (arms === 1) {            // right arm up
+      circle(x + i, y + 14, 9, O, 3 * PI / 4, 5 * PI / 4);
+      circle(x + 5 + i, y + 4, 9, O, 7 * PI / 4, PI / 4);
+    } else if (arms === 2) {     // left arm up
+      circle(x + i, y + 4, 9, O, 3 * PI / 4, 5 * PI / 4);
+      circle(x + 5 + i, y + 14, 9, O, 7 * PI / 4, PI / 4);
+    } else {                     // both down
+      circle(x + i, y + 14, 9, O, 3 * PI / 4, 5 * PI / 4);
+      circle(x + 5 + i, y + 14, 9, O, 7 * PI / 4, PI / 4);
+    }
+  }
+  const sp = getSprite(x - 15, y - 1, x + 14, y + 28);
+  pix = saved;
+  return sp;
+}
+function makeGorillas() {
+  const x = 278, y = 175;
+  GorD = drawGorilla(x, y, 3); GorL = drawGorilla(x, y, 2); GorR = drawGorilla(x, y, 1);
+}
+
+/* ---- DoSun ---- */
+function doSun(mouth) {
+  const x = 320, y = 25;
+  rectBF(x - 22, y - 18, x + 22, y + 18, BACKATTR);
+  circle(x, y, 12, SUNATTR); paint(x, y, SUNATTR, SUNATTR);
+  const S = SUNATTR;
+  line(x - 20, y, x + 20, y, S); line(x, y - 15, x, y + 15, S);
+  line(x - 15, y - 10, x + 15, y + 10, S); line(x - 15, y + 10, x + 15, y - 10, S);
+  line(x - 8, y - 13, x + 8, y + 13, S); line(x - 8, y + 13, x + 8, y - 13, S);
+  line(x - 18, y - 5, x + 18, y + 5, S); line(x - 18, y + 5, x + 18, y - 5, S);
+  if (mouth) { circle(x, y + 5, 3, 0); paint(x, y + 5, 0, 0); }
+  else circle(x, y, 8, 0, 210 * PI / 180, 330 * PI / 180);
+  circle(x - 3, y - 2, 1, 0); circle(x + 3, y - 2, 1, 0); set(x - 3, y - 2, 0); set(x + 3, y - 2, 0);
+}
+
+/* ---- MakeCityScape ---- */
+function makeCityScape(B) {
+  let x = 2, newHt;
+  const slope = fnRan(6);
+  switch (slope) { case 1: newHt = 15; break; case 2: newHt = 130; break; case 6: newHt = 130; break; default: newHt = 15; }
+  const bottom = 335, htInc = 10, defW = 37, randH = 120, wW = 3, wH = 6, wDV = 15, wDH = 10;
+  let cur = 1;
+  do {
+    if (slope === 1) newHt += htInc;
+    else if (slope === 2) newHt -= htInc;
+    else if (slope >= 3 && slope <= 5) { if (x > W / 2 | 0) newHt -= 2 * htInc; else newHt += 2 * htInc; }
+    let bw = fnRan(defW) + defW;
+    if (x + bw > W) bw = W - x - 2;
+    let bh = fnRan(randH) + newHt;
+    if (bh < htInc) bh = htInc;
+    if (bottom - bh <= GHEIGHT) bh = GHEIGHT - 5;
+    B[cur] = { x, y: bottom - bh };
+    const color = fnRan(3) + 4;
+    rectB(x - 1, bottom + 1, x + bw + 1, bottom - bh - 1, 0);
+    rectBF(x, bottom, x + bw, bottom - bh, color);
+    let c = x + 3;
+    do {
+      for (let i = bh - 3; i >= 7; i -= wDV) {
+        const wc = fnRan(4) === 1 ? 8 : WINDOWCOLOR;
+        rectBF(c, bottom - i, c + wW, bottom - i + wH, wc);
+      }
+      c += wDH;
+    } while (c < x + bw - 3);
+    x += bw + 2; cur++;
+  } while (x <= W - htInc);
+  lastBuilding = cur - 1;
+  wind = fnRan(10) - 5;
+  if (fnRan(3) === 1) wind += wind > 0 ? fnRan(10) : -fnRan(10);
+  if (wind !== 0) {
+    const wl = wind * 3 * 2, ad = wind > 0 ? -2 : 2;
+    line(W / 2, H - 5, W / 2 + wl, H - 5, EXPLOSION);
+    line(W / 2 + wl, H - 5, W / 2 + wl + ad, H - 5 - 2, EXPLOSION);
+    line(W / 2 + wl, H - 5, W / 2 + wl + ad, H - 5 + 2, EXPLOSION);
+  }
+}
+
+/* ---- PlaceGorillas ---- */
+function placeGorillas(B) {
+  for (let i = 1; i <= 2; i++) {
+    const n = i === 1 ? fnRan(2) + 1 : lastBuilding - fnRan(2);
+    const bw = B[n + 1].x - B[n].x;
+    GX[i] = bround(B[n].x + bw / 2 - 14);
+    GY[i] = B[n].y - 30;
+    put(GorD, GX[i], GY[i]);
+  }
+}
+
+/* ---- numeric input (GetNum) ---- */
+async function getNum(row, col) {
+  let res = '', done = false;
+  flushKeys();
+  while (!done) {
+    print(row, col, res + '_    ');
+    const k = await nextKey();
+    if (k === ABORT) throw ABORT;
+    if (/^[0-9]$/.test(k)) res += k;
+    else if (k === '.') { if (!res.includes('.')) res += k; }
+    else if (k === 'Enter') { if ((parseFloat(res) || 0) > 360) res = ''; else done = true; }
+    else if (k === 'Backspace') res = res.slice(0, -1);
+    else beep();
+  }
+  print(row, col, res + ' ');
+  return parseFloat(res) || 0;
+}
+
+/* ---- DoExplosion / ExplodeGorilla ---- */
+async function doExplosion(x, y) {
+  play('MBO0L32EFGEFDC');
+  const radius = H / 50;
+  for (let c = 0; c <= radius + 1e-9; c += .5) circle(x, y, c, EXPLOSION);
+  for (let c = radius; c >= -1e-9; c -= .5) { circle(x, y, c, BACKATTR); await sleep(11); }
+}
+async function explodeGorilla(x) {
+  const yAdj = 12, xAdj = 5, sx = W / 320, sy = H / 200;
+  const ph = x < W / 2 ? 1 : 2;
+  play('MBO0L16EFGEFDC');
+  const cx = GX[ph] + 3.5 * sx + xAdj, cyA = GY[ph] + 7 * sy + yAdj, cyB = GY[ph] + yAdj;
+  for (let i = 1; i <= 8 * sx; i++) {
+    circle(cx, cyA, i, EXPLOSION, 0, 2 * PI, 1.57);
+    line(GX[ph] + 7 * sx, GY[ph] + 9 * sy - i, GX[ph], GY[ph] + 9 * sy - i, EXPLOSION);
+    await sleep(14);
+  }
+  for (let i = 1; i <= 16 * sx; i++) {
+    if (i < 8 * sx) circle(cx, cyA, 8 * sx + 1 - i, BACKATTR, 0, 2 * PI, 1.57);
+    circle(cx, cyB, i, i % 2 + 1, 0, 2 * PI, 1.57);
+    await sleep(14);
+  }
+  for (let i = 24 * sx; i >= 1; i--) {
+    circle(cx, cyB, i, BACKATTR, 0, 2 * PI, 1.57);
+    await sleep(14);
+  }
+  return ph;
+}
+
+/* ---- PlotShot ---- */
+async function plotShot(startX, startY, angleDeg, velocity, pn) {
+  const ang = angleDeg / 180 * PI;
+  const ixv = Math.cos(ang) * velocity, iyv = Math.sin(ang) * velocity;
+  put(pn === 1 ? GorL : GorR, startX, startY);
+  play('MBo0L32A-L64CL16BL64A+');
+  await rest(.1);
+  put(GorD, startX, startY);
+
+  const adjust = 4, direction = pn === 2 ? 4 : -4;
+  let startXPos = startX; const startYPos = startY - adjust - 3;
+  if (pn === 2) startXPos += 25;
+  let impact = false, shotInSun = false, onScreen = true, needErase = false;
+  let t = 0, x = 0, y = 0, pointval = 0, oldx = 0, oldy = 0, oldrot = 0, rot = 0, playerHit = 0;
+  if (velocity < 2) { x = startX; y = startY; pointval = OBJECTCOLOR; }
+
+  while (!impact && onScreen) {
+    await rest(.02);
+    if (needErase) { needErase = false; drawBan(oldx, oldy, oldrot, false); }
+    x = startXPos + ixv * t + .5 * (wind / 5) * t * t;
+    y = startYPos + (-1 * (iyv * t) + .5 * gravity * t * t) * (H / 350);
+    if (x >= W - 10 || x <= 3 || y >= H - 3) onScreen = false;
+    if (onScreen && y > 0) {
+      let lookY = 0, lookX = 8 * (2 - pn);
+      do {
+        pointval = get(bround(x + lookX), bround(y + lookY));
+        if (pointval === 0) {
+          impact = false;
+          if (shotInSun) { if (Math.abs(W / 2 - x) > 20 || y > SUNHT) shotInSun = false; }
+        } else if (pointval === SUNATTR && y < SUNHT) {
+          if (!sunHit) doSun(true);
+          sunHit = true; shotInSun = true;
+        } else impact = true;
+        lookX += direction; lookY += 6;
+      } while (!(impact || lookX !== 4));
+      if (!shotInSun && !impact) {
+        rot = Math.round(t * 10) % 4;
+        drawBan(x, y, rot, true); needErase = true;
+      }
+      oldx = x; oldy = y; oldrot = rot;
+    }
+    t += .1;
+  }
+  if (pointval !== OBJECTCOLOR && impact) await doExplosion(x + adjust, y + adjust);
+  else if (pointval === OBJECTCOLOR) playerHit = await explodeGorilla(x);
+  return playerHit;
+}
+
+async function victoryDance(p) {
+  for (let i = 1; i <= 4; i++) {
+    put(GorL, GX[p], GY[p]); await play('MFO0L32EFGEFDC'); await rest(.2);
+    put(GorR, GX[p], GY[p]); await play('MFO0L32EFGEFDC'); await rest(.2);
+  }
+}
+
+/* ---- computer opponent: headless copy of PlotShot's flight and hit test ---- */
+function simShot(startX, startY, angleDeg, velocity, pn) {
+  const ang = angleDeg / 180 * PI, ixv = Math.cos(ang) * velocity, iyv = Math.sin(ang) * velocity;
+  const adjust = 4, direction = pn === 2 ? 4 : -4;
+  let startXPos = startX; const startYPos = startY - adjust - 3;
+  if (pn === 2) startXPos += 25;
+  let impact = false, shotInSun = false, onScreen = true, t = 0, x = 0, y = 0, pointval = 0, steps = 0;
+  if (velocity < 2) { x = startX; y = startY; pointval = OBJECTCOLOR; }
+  while (!impact && onScreen && steps++ < 4000) {
+    x = startXPos + ixv * t + .5 * (wind / 5) * t * t;
+    y = startYPos + (-1 * (iyv * t) + .5 * gravity * t * t) * (H / 350);
+    if (x >= W - 10 || x <= 3 || y >= H - 3) onScreen = false;
+    if (onScreen && y > 0) {
+      let lookY = 0, lookX = 8 * (2 - pn);
+      do {
+        pointval = get(bround(x + lookX), bround(y + lookY));
+        if (pointval === 0) { impact = false; if (shotInSun && (Math.abs(W / 2 - x) > 20 || y > SUNHT)) shotInSun = false; }
+        else if (pointval === SUNATTR && y < SUNHT) shotInSun = true;
+        else impact = true;
+        lookX += direction; lookY += 6;
+      } while (!(impact || lookX !== 4));
+    }
+    t += .1;
+  }
+  return { x, y, hit: impact && pointval === OBJECTCOLOR ? (x < W / 2 ? 1 : 2) : 0 };
+}
+const CPU_NOISE = { easy: [16, .3], medium: [9, .15], hard: [3, .05], impossible: [0, 0] };
+function cpuAim(pn, level) {
+  const opp = 3 - pn, tx = GX[opp] + 14, ty = GY[opp] + 15;
+  let best = 1e9, picks = [];
+  for (let a = 1; a <= 89; a++) for (let v = 10; v <= 240; v += 2) {
+    const r = simShot(GX[pn], GY[pn], pn === 2 ? 180 - a : a, v, pn);
+    const d = r.hit === opp ? 0 : r.hit === pn ? 1e6 : Math.hypot(r.x - tx, r.y - ty);
+    if (d < best) { best = d; picks = [[a, v]]; } else if (d === best && d === 0) picks.push([a, v]);
+  }
+  let [a, v] = picks[Math.floor(Math.random() * picks.length)];
+  const [da, dv] = CPU_NOISE[level] || CPU_NOISE.medium;
+  a += (Math.random() * 2 - 1) * da; v *= 1 + (Math.random() * 2 - 1) * dv;
+  return [Math.min(89, Math.max(1, Math.round(a))), Math.max(1, Math.round(v))];
+}
+
+async function doShot(pn, x, y, cpu) {
+  const col = pn === 1 ? 1 : 66;
+  let angle, velocity;
+  if (cpu && pn === 2) {
+    const [a, v] = cpuAim(2, cpu);
+    print(2, col, 'Angle:'); await sleep(900);
+    print(2, col + 7, String(a)); await sleep(500);
+    print(3, col, 'Velocity:'); await sleep(700);
+    print(3, col + 10, String(v)); await sleep(600);
+    angle = a; velocity = v;
+  } else {
+    print(2, col, 'Angle:');
+    angle = await getNum(2, col + 7);
+    print(3, col, 'Velocity:');
+    velocity = await getNum(3, col + 10);
+  }
+  if (pn === 2) angle = 180 - angle;
+  for (let i = 1; i <= 4; i++) { print(i, 1, ' '.repeat(30)); print(i, 50, ' '.repeat(30)); }
+  sunHit = false;
+  const hit = await plotShot(x, y, angle, velocity, pn);
+  if (hit === 0) return 0;
+  let w = pn; if (hit === pn) w = 3 - pn;
+  await victoryDance(w);
+  return w;
+}
+
+/* ================= screens ================= */
+async function sparklePause() {
+  const A$ = '*    '.repeat(17);
+  flushKeys();
+  let stop = false; nextKey().then(() => { stop = true; });
+  while (!stop) {
+    for (let a = 1; a <= 5 && !stop; a++) {
+      print(1, 1, A$.substr(a - 1, 80), 4);
+      print(22, 1, A$.substr(6 - a - 1, 80), 4);
+      for (let b = 2; b <= 21; b++) {
+        const c = (a + b) % 5;
+        if (c === 1) { print(b, 80, '*', 4); print(23 - b, 1, '*', 4); }
+        else { print(b, 80, ' ', 4); print(23 - b, 1, ' ', 4); }
+      }
+      await sleep(85);
+    }
+  }
+}
+async function intro() {
+  setText();
+  center(4, 'Q B a s i c    G O R I L L A S', 15);
+  center(6, 'Copyright (C) Microsoft Corporation 1990', 7);
+  center(8, 'Your mission is to hit your opponent with the exploding', 7);
+  center(9, 'banana by varying the angle and power of your throw, taking', 7);
+  center(10, 'into account wind speed, gravity, and the city skyline.', 7);
+  center(11, 'The wind speed is shown by a directional arrow at the bottom', 7);
+  center(12, 'of the playing field, its length relative to its strength.', 7);
+  center(24, 'Press any key to continue', 7);
+  play('MBT160O1L8CDEDCDL4ECC');
+  await sparklePause();
+}
+async function lineInput(row, col, prompt, q) {
+  const p = prompt + (q ? '? ' : '');
+  print(row, col, p, 7);
+  const c0 = col + p.length; let s = '', blink = 0;
+  flushKeys();
+  for (;;) {
+    print(row, c0, s + '_  ', 7);
+    const k = await nextKey();
+    if (k === 'Enter') { print(row, c0, s + '   ', 7); return s; }
+    if (k === 'Backspace') s = s.slice(0, -1);
+    else if (k.length === 1 && c0 + s.length < 78) s += k;
+  }
+}
+const val = s => { const m = /^\s*[-+]?(\d+\.?\d*|\.\d+)/.exec(s); return m ? parseFloat(m[0]) : 0; };
+async function getInputs() {
+  setText();
+  let n1 = await lineInput(8, 15, "Name of Player 1 (Default = 'Player 1'): ", false);
+  n1 = n1 === '' ? 'Player 1' : n1.slice(0, 10);
+  let n2 = await lineInput(10, 15, "Name of Player 2 (Default = 'Player 2'): ", false);
+  n2 = n2 === '' ? 'Player 2' : n2.slice(0, 10);
+  let num, g;
+  do {
+    print(12, 56, ' '.repeat(25));
+    g = await lineInput(12, 13, 'Play to how many total points (Default = 3)', true);
+    num = bround(val(g.slice(0, 2)));
+  } while (!((num > 0 && g.length < 3) || g.length === 0));
+  if (num === 0) num = 3;
+  let gr, gs;
+  do {
+    print(14, 53, ' '.repeat(28));
+    gs = await lineInput(14, 17, 'Gravity in Meters/Sec (Earth = 9.8)', true);
+    gr = val(gs);
+  } while (!(gr > 0 || gs.length === 0));
+  if (gr === 0) gr = 9.8;
+  gravity = gr;
+  return { n1, n2, num };
+}
+async function gorillaIntro(n1, n2) {
+  print(16, 34, '--------------', 7); print(18, 34, 'V = View Intro', 7);
+  print(19, 34, 'P = Play Game', 7); print(21, 35, 'Your Choice?', 7);
+  flushKeys();
+  const k = await nextKey();
+  setGame(); makeGorillas();
+  if (k.toUpperCase() === 'V') {
+    const x = 278, y = 175;
+    center(2, 'Q B A S I C   G O R I L L A S');
+    center(5, '             STARRING:               ');
+    center(7, n1 + ' AND ' + n2);
+    put(GorD, x - 13, y); put(GorD, x + 47, y);
+    await rest(1);
+    put(GorL, x - 13, y); put(GorR, x + 47, y);
+    play('t120o1l16b9n0baan0bn0bn0baaan0b9n0baan0b'); await rest(.3);
+    put(GorR, x - 13, y); put(GorL, x + 47, y);
+    play('o2l16e-9n0e-d-d-n0e-n0e-n0e-d-d-d-n0e-9n0e-d-d-n0e-'); await rest(.3);
+    put(GorL, x - 13, y); put(GorR, x + 47, y);
+    play('o2l16g-9n0g-een0g-n0g-n0g-eeen0g-9n0g-een0g-'); await rest(.3);
+    put(GorR, x - 13, y); put(GorL, x + 47, y);
+    play('o2l16b9n0baan0g-n0g-n0g-eeen0o1b9n0baan0b'); await rest(.3);
+    for (let i = 1; i <= 4; i++) {
+      put(GorL, x - 13, y); put(GorR, x + 47, y); play('T160O0L32EFGEFDC'); await rest(.1);
+      put(GorR, x - 13, y); put(GorL, x + 47, y); play('T160O0L32EFGEFDC'); await rest(.1);
+    }
+  }
+}
+async function playGame(n1, n2, numGames, cpu) {
+  const B = [], wins = [0, 0, 0]; let J = 1;
+  for (let g = 1; g <= numGames; g++) {
+    cls(); makeCityScape(B); placeGorillas(B); doSun(false);
+    let hit = false;
+    while (!hit) {
+      J = 1 - J;
+      print(1, 1, n1); print(1, 80 - 1 - n2.length, n2);
+      center(23, wins[1] + '>Score<' + wins[2]);
+      const tosser = J + 1;
+      const w = await doShot(tosser, GX[tosser], GY[tosser], cpu);
+      hit = w !== 0;
+      if (sunHit) doSun(false);
+      if (hit) wins[cpu ? w : tosser]++;
+    }
+    await sleep(1000);
+  }
+  setText();
+  center(8, 'GAME OVER!', 7);
+  center(10, 'Score:', 7);
+  print(11, 30, n1, 7); print(11, 50, String(wins[1]), 7);
+  print(12, 30, n2, 7); print(12, 50, String(wins[2]), 7);
+  center(24, 'Press any key to continue', 7);
+  await sparklePause();
+}
+
+/* ================= online play ================= */
+const $ = id => document.getElementById(id);
+const WS_URL = (location.protocol === 'https:' ? 'wss://' : 'ws://') + location.host + '/gorillas/ws';
+let ws = null, inGame = false, me = 0, names = ['', ''], seeds = [], built = -1, owins = [0, 0, 0], clockT = null;
+const Bld = [];
+class Left extends Error {}
+class Quit extends Error {}
+const inbox = []; let inWait = null;
+const push = m => { if (inWait) { const r = inWait; inWait = null; r(m); } else inbox.push(m); };
+const pop = () => inbox.length ? Promise.resolve(inbox.shift()) : new Promise(r => { inWait = r; });
+async function waitFor(...types) {
+  for (;;) {
+    const m = await pop();
+    if (m.t === 'left') throw Object.assign(new Left('left'), { m });
+    if (m.t === 'closed') throw Object.assign(new Left('closed'), { m });
+    if (m.t === 'quit') throw new Quit('quit');
+    if (!types.length || types.includes(m.t)) return m;
+  }
+}
+const send = o => { if (ws && ws.readyState === 1) ws.send(JSON.stringify(o)); };
+function show(id) { for (const p of ['p-menu', 'p-cpu', 'p-lobby', 'p-wait']) $(p).hidden = p !== id; $('ui').hidden = !id; }
+let toastT = null;
+function toast(msg) { const t = $('toast'); t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => { t.hidden = true; }, 4500); }
+function setStatus(t) { $('status').textContent = t ? '| ' + t : ''; }
+function startClock(sec, onZero) {
+  const end = Date.now() + sec * 1000;
+  const tick = () => { const left = Math.max(0, Math.ceil((end - Date.now()) / 1000)); setStatus('your turn, ' + left + 's'); if (left <= 0) { stopClock(); onZero(); } };
+  stopClock(); tick(); if (!clockT && Date.now() < end) clockT = setInterval(tick, 250);
+}
+function stopClock() { if (clockT) { clearInterval(clockT); clockT = null; } }
+
+function connect() {
+  return new Promise((res, rej) => {
+    if (ws && ws.readyState === 1) return res();
+    let done = false;
+    const sock = new WebSocket(WS_URL); ws = sock;
+    const to = setTimeout(() => { if (!done) { done = true; try { sock.close(); } catch (e) {} rej(new Error('timeout')); } }, 8000);
+    sock.onopen = () => { if (!done) { done = true; clearTimeout(to); res(); } };
+    sock.onmessage = e => { let m; try { m = JSON.parse(e.data); } catch (x) { return; } onMsg(m); };
+    sock.onclose = () => {
+      if (!done) { done = true; clearTimeout(to); rej(new Error('closed')); }
+      if (ws === sock) {
+        ws = null;
+        if (inGame) { push({ t: 'closed' }); pushKey(ABORT); }
+        else { toast('Disconnected from the server.'); show('p-menu'); }
+      }
+    };
+  });
+}
+
+function onMsg(m) {
+  switch (m.t) {
+    case 'welcome': $('l-name').textContent = m.name; $('l-online').textContent = m.online + ' online'; break;
+    case 'name': $('l-name').textContent = m.name; break;
+    case 'rooms': renderRooms(m); break;
+    case 'err': toast(m.msg); break;
+    case 'room': if (!inGame) { $('w-code').textContent = m.code; $('w-link').textContent = location.origin + '/gorillas/#' + m.code; show('p-wait'); } break;
+    case 'start': if (inGame) push(m); else runOnline(m); break;
+    case 'rematch': if (inGame) $('o-msg').textContent = 'Opponent wants a rematch'; break;
+    case 'left': if (inGame) { push(m); pushKey(ABORT); } break;
+    case 'pong': break;
+    default: if (inGame) push(m);
+  }
+}
+function renderRooms(m) {
+  $('l-online').textContent = m.online + ' online, ' + m.playing + ' playing';
+  const ul = $('rooms'); ul.textContent = '';
+  if (!m.rooms.length) { const li = document.createElement('li'); li.innerHTML = '<span>No open rooms. Make one or hit Quick match.</span>'; ul.appendChild(li); return; }
+  for (const r of m.rooms) {
+    const li = document.createElement('li');
+    const info = document.createElement('div'); info.textContent = r.host; const sp = document.createElement('span'); sp.textContent = ' ' + r.rounds + ' rounds, g ' + r.gravity; info.appendChild(sp);
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'sm'; b.textContent = 'Join'; b.onclick = () => send({ t: 'join', code: r.code });
+    li.appendChild(info); li.appendChild(b); ul.appendChild(li);
+  }
+}
+async function goLobby(code) {
+  show('p-lobby');
+  try { await connect(); } catch (e) { toast('Could not reach the game server.'); show('p-menu'); return; }
+  send({ t: 'lobby', on: true });
+  if (code) send({ t: 'join', code });
+}
+
+/* ---- in game ---- */
+function hud() {
+  print(1, 1, ' '.repeat(30)); print(1, 51, ' '.repeat(30));
+  print(1, 1, names[0]); print(1, 80 - 1 - names[1].length, names[1]);
+  center(23, owins[1] + '>Score<' + owins[2]);
+}
+function clearRows() { for (let i = 2; i <= 4; i++) { print(i, 1, ' '.repeat(30)); print(i, 50, ' '.repeat(30)); } }
+function buildRound(g) {
+  rng = mulberry32(seeds[g]);
+  cls(); makeCityScape(Bld); placeGorillas(Bld); doSun(false);
+  rng = Math.random; built = g;
+}
+async function throwIt(p, a, v, mine, n) {
+  if (p === 2) a = 180 - a;
+  clearRows(); hud(); sunHit = false;
+  const hit = await plotShot(GX[p], GY[p], a, v, p);
+  if (sunHit) doSun(false);
+  if (mine) send({ t: 'result', n, hit });
+}
+async function onTurn(m) {
+  if (m.g !== built) buildRound(m.g);
+  owins = m.wins; clearRows(); hud();
+  const p = m.p, col = p === 1 ? 1 : 66;
+  if (p === me) {
+    flushKeys();
+    print(2, col, 'Angle:');
+    let angle, velocity;
+    startClock(m.seconds, () => pushKey(ABORT));
+    try {
+      angle = await getNum(2, col + 7);
+      print(3, col, 'Velocity:');
+      velocity = await getNum(3, col + 10);
+    } catch (e) {
+      stopClock();
+      if (e !== ABORT) throw e;
+      clearRows(); hud(); setStatus('');
+      send({ t: 'skip', n: m.n });
+      return;
+    }
+    stopClock(); setStatus('');
+    send({ t: 'shot', n: m.n, a: angle, v: velocity });
+    await throwIt(p, angle, velocity, true, m.n);
+  } else {
+    setStatus(names[p - 1] + ' is aiming');
+    const r = await waitFor('shot', 'skip');
+    setStatus('');
+    if (r.t === 'skip') { toast(names[p - 1] + ' ran out of time'); return; }
+    print(2, col, 'Angle: ' + r.a); print(3, col, 'Velocity: ' + r.v);
+    await sleep(700);
+    await throwIt(p, r.a, r.v, false, r.n);
+  }
+}
+async function onOver(m) {
+  stopClock(); setStatus('');
+  setText();
+  center(8, 'GAME OVER!', 7);
+  center(10, 'Score:', 7);
+  print(11, 30, names[0], 7); print(11, 50, String(m.wins[1]), 7);
+  print(12, 30, names[1], 7); print(12, 50, String(m.wins[2]), 7);
+  center(14, m.winner ? names[m.winner - 1] + (m.winner === me ? ' (you) wins!' : ' wins!') : 'Draw!', 14);
+  $('o-msg').textContent = ''; $('o-rematch').disabled = false; $('p-over').hidden = false;
+  return await waitFor('start');
+}
+async function playOnline(st) {
+  me = st.you; names = st.names; gravity = st.gravity; seeds = st.seeds; built = -1; owins = [0, 0, 0];
+  inbox.length = 0; $('p-over').hidden = true;
+  setGame(); makeGorillas(); hud();
+  setStatus('vs ' + names[me === 1 ? 1 : 0]);
+  for (;;) {
+    const m = await waitFor();
+    if (m.t === 'turn') await onTurn(m);
+    else if (m.t === 'round_end') { owins = m.wins; hud(); await victoryDance(m.winner); }
+    else if (m.t === 'game_over') return await onOver(m);
+  }
+}
+async function runOnline(start) {
+  inGame = true; inbox.length = 0; $('ui').hidden = true;
+  let st = start;
+  try { for (;;) st = await playOnline(st); }
+  catch (e) {
+    if (e instanceof Left) toast(e.m && e.m.name ? e.m.name + ' left the game.' : 'Connection lost.');
+    else if (!(e instanceof Quit) && e !== ABORT) console.error(e);
+  }
+  stopClock(); setStatus(''); inGame = false; $('p-over').hidden = true; rng = Math.random;
+  setText();
+  if (ws) { send({ t: 'lobby', on: true }); show('p-lobby'); } else show('p-menu');
+}
+
+async function cpuGame(level) {
+  $('ui').hidden = true; gravity = 9.8;
+  setGame(); makeGorillas();
+  await playGame('You', 'CPU', 3, level);
+  setText(); show('p-menu');
+}
+
+/* ---- local (original) game ---- */
+async function localGame() {
+  $('ui').hidden = true;
+  await intro();
+  const { n1, n2, num } = await getInputs();
+  await gorillaIntro(n1, n2);
+  await playGame(n1, n2, num);
+  setText(); show('p-menu');
+}
+
+$('b-local').onclick = () => { localGame(); };
+$('b-cpu').onclick = () => show('p-cpu');
+$('c-back').onclick = () => show('p-menu');
+document.querySelectorAll('#p-cpu [data-lvl]').forEach(b => { b.onclick = () => cpuGame(b.dataset.lvl); });
+$('b-online').onclick = () => goLobby();
+$('l-back').onclick = () => { send({ t: 'lobby', on: false }); show('p-menu'); };
+$('l-reroll').onclick = () => send({ t: 'reroll' });
+$('b-quick').onclick = () => send({ t: 'quick' });
+$('b-create').onclick = () => send({ t: 'create', public: $('m-public').checked, rounds: +$('m-rounds').value, gravity: +$('m-grav').value });
+$('b-join').onclick = () => { const c = $('j-code').value.trim(); if (c.length === 4) send({ t: 'join', code: c }); else toast('Codes are 4 letters.'); };
+$('j-code').addEventListener('keydown', e => { if (e.key === 'Enter') $('b-join').click(); });
+$('w-leave').onclick = () => { send({ t: 'leave' }); send({ t: 'lobby', on: true }); show('p-lobby'); };
+$('w-copy').onclick = () => { const t = $('w-link').textContent; if (navigator.clipboard) navigator.clipboard.writeText(t).then(() => toast('Link copied.'), () => toast(t)); else toast(t); };
+$('o-rematch').onclick = () => { send({ t: 'rematch' }); $('o-rematch').disabled = true; $('o-msg').textContent = 'Waiting for opponent...'; };
+$('o-leave').onclick = () => { send({ t: 'leave' }); push({ t: 'quit' }); pushKey(ABORT); };
+
+/* ---- title screen: animated skyline + menu hotkeys ---- */
+(function skyline() {
+  const el = $('skyline'); if (!el) return;
+  const still = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const W = 3200, H = 320, S = 3, CX = 1600, R = Math.random;
+  const C = { cyan: '#00AAAA', red: '#AA0000', gray: '#AAAAAA', lit: '#FFFF55', dark: '#555555', ape: '#FFAA55', yellow: '#FFFF55', lred: '#FF5555', sky: '#0000AA' };
+  const pix = (map, color, ox, oy, flip) => {
+    let o = '';
+    map.forEach((row, y) => {
+      const r = flip ? row.split('').reverse().join('') : row;
+      for (let x = 0; x < r.length;) {
+        if (r[x] !== 'X') { x++; continue; }
+        let w = 0; while (r[x + w] === 'X') w++;
+        o += `<rect x="${ox + x * S}" y="${oy + y * S}" width="${w * S}" height="${S}" fill="${color}"/>`; x += w;
+      }
+    });
+    return o;
+  };
+  const apeUp = ['XX...XXXX.....', 'XX..XXXXXX....', 'XX..X.XX.X....', 'XX..XXXXXX....', 'XX...XXXX.....', 'XXXXXXXXXXXX..', '.XXXXXXXXXXXX.', '....XXXXXX.XXX', '....XXXXXX..XX', '....XXXXXX..XX', '.....XXXX...XX', '....XXXXXX....', '...XXX..XXX...', '...XX....XX...', '..XXX....XXX..'];
+  const apeDown = ['.....XXXX.....', '....XXXXXX....', '....X.XX.X....', '....XXXXXX....', '.....XXXX.....', '..XXXXXXXXXX..', '.XXXXXXXXXXXX.', 'XXX.XXXXXX.XXX', 'XX..XXXXXX..XX', 'XX..XXXXXX..XX', 'XX...XXXX...XX', '....XXXXXX....', '...XXX..XXX...', '...XX....XX...', '..XXX....XXX..'];
+  const banana = ['X.....', 'XX....', '.XX...', '.XXX..', '..XXXX', '...XX.'];
+  const b = [];
+  for (let x = 0; x < W;) { const w = 64 + (R() * 48 | 0), h = 100 + (R() * 130 | 0); b.push({ x, w, h, c: [C.cyan, C.red, C.gray][R() * 3 | 0] }); x += w + 2; }
+  const near = t => b.reduce((best, q, i) => Math.abs(q.x + q.w / 2 - t) < Math.abs(b[best].x + b[best].w / 2 - t) ? i : best, 0);
+  const L = near(CX - 400), RI = near(CX + 400);
+  for (const i of [L, RI]) { b[i].h = 140 + (R() * 30 | 0); for (const j of [i - 1, i + 1]) if (b[j]) b[j].h = Math.min(b[j].h, b[i].h + 10); }
+  let svg = '';
+  for (const q of b) {
+    const top = H - q.h, cols = Math.floor((q.w - 8) / 14), rows = Math.floor((q.h - 8) / 20);
+    const ox = q.x + Math.round((q.w - (cols * 14 - 8)) / 2);
+    svg += `<rect x="${q.x}" y="${top}" width="${q.w}" height="${q.h}" fill="${q.c}"/>`;
+    for (let i = 0; i < cols; i++) for (let j = 0; j < rows; j++) svg += `<rect x="${ox + i * 14}" y="${top + 8 + j * 20}" width="6" height="11" fill="${R() < .72 ? C.lit : C.dark}"/>`;
+  }
+  const gx = i => b[i].x + b[i].w / 2 - 21, gy = i => H - b[i].h - 45;
+  const lx = gx(L), ly = gy(L), rx = gx(RI), ry = gy(RI);
+  const swap = (vals, keys) => still ? '' : `<animate attributeName="opacity" values="${vals}" keyTimes="${keys}" calcMode="discrete" dur="4.8s" repeatCount="indefinite"/>`;
+  svg += `<g>${pix(apeUp, C.ape, lx, ly)}${swap('1;0;0', '0;0.0833;1')}</g><g opacity="0">${pix(apeDown, C.ape, lx, ly)}${swap('0;1;1', '0;0.0833;1')}</g>`;
+  svg += `<g opacity="0">${pix(apeUp, C.ape, rx, ry, true)}${swap('0;1;0', '0;0.5;0.5833')}</g><g>${pix(apeDown, C.ape, rx, ry, true)}${swap('1;0;1', '0;0.5;0.5833')}</g>`;
+  const sx = lx + 3, sy = ly - 10, ex = rx + 39, ey = ry - 10;
+  const path = `M${sx} ${sy} Q${(sx + ex) / 2} -60 ${ex} ${ey}`;
+  if (still) svg += `<g transform="translate(${(sx + ex) / 2} ${(sy + ey - 120) / 4 + 6})">${pix(banana, C.yellow, -9, -9)}</g>`;
+  else svg += `<g><animateMotion dur="4.8s" repeatCount="indefinite" keyPoints="0;1;0" keyTimes="0;0.5;1" calcMode="linear" path="${path}"/><g>${pix(banana, C.yellow, -9, -9)}<animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="0.5s" repeatCount="indefinite"/></g></g>`;
+  const taunts = ['NICE ARM, CHUMP!', 'MISSED ME!', 'IS THAT ALL?', 'BANANA TIME!', 'MIND THE WIND!'];
+  const t = taunts[R() * taunts.length | 0], tw = t.length * 12 + 26, tx = rx + 42 - tw, ty = ry - 52;
+  svg += `<g class="taunt"><rect x="${tx + 4}" y="${ty + 4}" width="${tw}" height="36" fill="#000"/><rect x="${tx}" y="${ty}" width="${tw}" height="36" fill="#fff" stroke="#000" stroke-width="3"/><text x="${tx + 13}" y="${ty + 24}" font-family="'Press Start 2P', monospace" font-size="12" fill="#000">${t}</text></g>`;
+  svg += `<g class="score"><rect x="${CX - 34}" y="${H - 60}" width="56" height="4" fill="${C.lred}"/><path d="M${CX + 22} ${H - 67} L${CX + 36} ${H - 58} L${CX + 22} ${H - 49} Z" fill="${C.lred}"/>`;
+  svg += `<rect x="${CX - 66}" y="${H - 38}" width="132" height="30" fill="${C.sky}"/><text x="${CX}" y="${H - 17}" text-anchor="middle" font-family="'Press Start 2P', monospace" font-size="12" fill="#fff">0&gt;Score&lt;0</text></g>`;
+  el.innerHTML = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMax slice" shape-rendering="crispEdges">${svg}</svg>`;
+})();
+
+document.addEventListener('keydown', e => {
+  if ($('ui').hidden || e.ctrlKey || e.metaKey || e.altKey) return;
+  const tg = e.target; if (tg && /^(INPUT|SELECT|TEXTAREA)$/.test(tg.tagName)) return;
+  const k = e.key; let btn = null;
+  if (!$('p-menu').hidden) btn = $({ 1: 'b-online', 2: 'b-cpu', 3: 'b-local' }[k]);
+  else if (!$('p-cpu').hidden) btn = k === 'Escape' ? $('c-back') : document.querySelector('#p-cpu [data-lvl="' + ['easy', 'medium', 'hard', 'impossible'][+k - 1] + '"]');
+  else if (!$('p-lobby').hidden && k === 'Escape') btn = $('l-back');
+  if (btn) { e.preventDefault(); e.stopImmediatePropagation(); btn.click(); return; }
+  if (k.length === 1 || k === 'Enter' || k === 'Backspace') e.stopImmediatePropagation(); // keep menu keystrokes out of the game's key buffer
+}, true);
+
+(function main() {
+  const h = (location.hash || '').replace('#', '').toUpperCase();
+  if (/^[A-Z]{4}$/.test(h)) { history.replaceState(null, '', location.pathname); goLobby(h); }
+  else show('p-menu');
+})();
+
+window.__gorillas = { get pix() { return main; }, pushKey, send,
+  async cpuTest(level) { setGame(); makeGorillas(); gravity = 9.8; const B = []; cls(); makeCityScape(B); placeGorillas(B); doSun(false);
+    const [a, v] = cpuAim(2, level); const pre = simShot(GX[2], GY[2], 180 - a, v, 2).hit; const real = await plotShot(GX[2], GY[2], 180 - a, v, 2); return { a, v, pre, real }; }, get pal() { return pal; }, state: () => ({ GX, GY, wind, gravity }) };
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,14 @@
+# Gorillas online server. Run from this folder: docker compose up -d
+services:
+  gorillas:
+    image: node:20-alpine
+    working_dir: /app
+    command: ["node", "server.js"]
+    environment:
+      # the page's origin, comma separated if more than one
+      - ALLOWED_ORIGINS=https://example.com
+    ports:
+      - "3000:3000"
+    volumes:
+      - ./:/app:ro
+    restart: unless-stopped
