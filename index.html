@@ -30,6 +30,11 @@
     padding: 20px 32px 24px; display: flex; flex-direction: column; align-items: center; }
   footer > div { width: min(100%, 1136px); }
   footer b { color: var(--yellow); font-weight: normal; }
+  footer .src { margin-top: 8px; }
+  footer a { color: var(--lcyan); }
+  footer a:hover { color: #fff; }
+  .gh { font-family: var(--px); font-size: 10px; line-height: 1.5; color: var(--lcyan); text-decoration: none; border-bottom: 2px solid transparent; }
+  .gh:hover { color: #fff; border-bottom-color: #fff; }
   footer .credit { color: #808080; font-size: 17px; margin-top: 8px; }
 
   /* title screen: while a menu panel is up, it takes over the page and the game canvas hides */
@@ -137,6 +142,7 @@
         <button class="big" id="b-local" type="button" style="--bc:#FFFFFF"><span class="lbl"><span class="l1">2 PLAYERS, 1 SCREEN</span><span class="l2">Pass the keyboard, talk trash</span></span><kbd>3</kbd></button>
       </div>
       <p class="hint">PRESS 1, 2 OR 3</p>
+      <a class="gh" href="https://github.com/GhostInTheBus/gorillas" target="_blank" rel="noopener">SOURCE CODE ON GITHUB</a>
     </div>
     <div class="panel" id="p-cpu" hidden>
       <h1>VS COMPUTER</h1>
@@ -188,6 +194,7 @@
 <input id="kb" type="text" inputmode="text" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" aria-hidden="true" tabindex="-1">
 <footer>
   <div><b>HOW TO PLAY:</b> type an angle, press Enter, type a velocity, press Enter. Mind the wind arrow at the bottom. Player 2 throws left, angle still measured up from the ground. On a phone, tap the screen to bring up the keyboard.</div>
+  <div class="src">Free and open source: <a href="https://github.com/GhostInTheBus/gorillas" target="_blank" rel="noopener">github.com/GhostInTheBus/gorillas</a></div>
   <div class="credit">QBasic Gorillas &copy; Microsoft Corporation 1990. Rebuilt for the browser from the original GORILLA.BAS: same city generator, wind, gravity, pixel hit tests and banana bitmaps. Not affiliated with Microsoft.</div>
 </footer>
 
