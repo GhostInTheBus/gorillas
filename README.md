@@ -50,3 +50,7 @@ There is a `docker-compose.yml` and an nginx example (`nginx-location.conf`) in 
 QBasic Gorillas © Microsoft Corporation 1990. This is a fan restoration, not affiliated with or endorsed by Microsoft. GORILLA.BAS itself is not included here.
 
 Fonts: Press Start 2P and VT323, both SIL Open Font License, inlined in `index.html`.
+
+## Support
+
+If you like this, you can [buy me a coffee](https://buymeacoffee.com/ghostinthebus).
